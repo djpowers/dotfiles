@@ -1,19 +1,19 @@
 [[snippets]]
-trigger = ":date"
+trigger = ";date"
 replace = "{{date}}"
 description = "Current date"
 
 [[snippets]]
-trigger = ":time"
+trigger = ";time"
 replace = "{{time}}"
 description = "Current time"
 
 [[snippets]]
-trigger = ":clip"
+trigger = ";clip"
 replace = "{{clipboard}}"
 description = "Paste current clipboard text"
 
 [[snippets]]
-trigger = ":sig"
+trigger = ";sig"
 replace = "Best regards,\nYour Name{{cursor}}"
 description = "Signature snippet with cursor placement"
