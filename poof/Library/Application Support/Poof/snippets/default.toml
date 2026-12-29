@@ -32,6 +32,16 @@ trigger = ";qs"
 replace = "document.querySelector({{cursor}})"
 description = "DOM query selector"
 
+[[snippets]]
+trigger = ";iop"
+replace = "IO.puts({{cursor}})"
+description = "Elixir puts"
+
+[[snippets]]
+trigger = ";iex"
+replace = "require IEx\nIEx.pry()"
+description = "Elixir debugger"
+
 # Work
 
 [[snippets]]
