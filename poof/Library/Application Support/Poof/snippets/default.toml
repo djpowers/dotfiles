@@ -15,5 +15,5 @@ description = "Paste current clipboard text"
 
 [[snippets]]
 trigger = ";sig"
-replace = "Best regards,\nYour Name{{cursor}}"
+replace = "Best,\nDave{{cursor}}"
 description = "Signature snippet with cursor placement"
