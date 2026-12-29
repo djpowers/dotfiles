@@ -20,7 +20,19 @@ trigger = ";sig"
 replace = "Best,\nDave{{cursor}}"
 description = "Signature snippet with cursor placement"
 
-# Modifier key symbols
+# Symbols
+
+[[snippets]]
+trigger = ";sparkle"
+replace = "✦"
+description = "Sparkle"
+
+[[snippets]]
+trigger = ";x"
+replace = "×"
+description = "Multiplication"
+
+## Modifier keys
 
 [[snippets]]
 trigger = ";ctrl"
