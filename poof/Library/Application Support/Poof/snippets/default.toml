@@ -32,6 +32,18 @@ trigger = ";qs"
 replace = "document.querySelector({{cursor}})"
 description = "DOM query selector"
 
+# Work
+
+[[snippets]]
+trigger = ";rdate"
+replace = "{{date}}-{{cursor}}"
+description = "Release date"
+
+[[snippets]]
+trigger = ";su"
+replace = "today:\n{{cursor}}\ntomorrow:\n"
+description = "Standup update"
+
 # Symbols
 
 [[snippets]]
