@@ -1,3 +1,5 @@
+# Defaults
+
 [[snippets]]
 trigger = ";date"
 replace = "{{date}}"
@@ -17,3 +19,25 @@ description = "Paste current clipboard text"
 trigger = ";sig"
 replace = "Best,\nDave{{cursor}}"
 description = "Signature snippet with cursor placement"
+
+# Modifier key symbols
+
+[[snippets]]
+trigger = ";ctrl"
+replace = "⌃"
+description = "Command"
+
+[[snippets]]
+trigger = ";opt"
+replace = "⌥"
+description = "Option"
+
+[[snippets]]
+trigger = ";shift"
+replace = "⇧"
+description = "Shift"
+
+[[snippets]]
+trigger = ";command"
+replace = "⌘"
+description = "Command"
