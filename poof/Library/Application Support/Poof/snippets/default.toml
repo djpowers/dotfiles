@@ -20,6 +20,18 @@ trigger = ";sig"
 replace = "Best,\nDave{{cursor}}"
 description = "Signature snippet with cursor placement"
 
+# Programming
+
+[[snippets]]
+trigger = ";log"
+replace = "console.log({{cursor}})"
+description = "Console log"
+
+[[snippets]]
+trigger = ";qs"
+replace = "document.querySelector({{cursor}})"
+description = "DOM query selector"
+
 # Symbols
 
 [[snippets]]
